@@ -1,0 +1,402 @@
+{
+  "100": {
+    "cpu": {
+      "FCFS": {
+        "algoritmo": "FCFS",
+        "tiempo_espera_promedio": 277.92,
+        "tiempo_respuesta_promedio": 292.21,
+        "throughput": 0.06983240223463687,
+        "tiempo_total": 1432,
+        "utilizacion_cpu": 99.79050279329608,
+        "tiempo_ejecucion": 0.011617660522460938
+      },
+      "SJF": {
+        "algoritmo": "SJF",
+        "tiempo_espera_promedio": 875.11,
+        "tiempo_respuesta_promedio": 889.4,
+        "throughput": 0.0429000429000429,
+        "tiempo_total": 2331,
+        "utilizacion_cpu": 61.30416130416131,
+        "tiempo_ejecucion": 0.012429952621459961
+      },
+      "RoundRobin": {
+        "algoritmo": "Round Robin",
+        "tiempo_espera_promedio": 346.05,
+        "tiempo_respuesta_promedio": 360.34,
+        "throughput": 0.06983240223463687,
+        "tiempo_total": 1432,
+        "quantum": 4,
+        "utilizacion_cpu": 99.79050279329608,
+        "tiempo_ejecucion": 0.0682525634765625
+      }
+    },
+    "memoria": {
+      "Particiones_Fijas": {
+        "algoritmo": "Particiones Fijas",
+        "tasa_admision": 47.0,
+        "utilizacion_memoria": 61.03723404255319,
+        "fragmentacion_interna": 1172,
+        "tiempo_ejecucion": 0.011648178100585938
+      },
+      "Particiones_Variables": {
+        "algoritmo": "Particiones Variables",
+        "tasa_admision": 32.0,
+        "utilizacion_memoria": 95.41015625,
+        "fragmentacion_externa": 47,
+        "tiempo_ejecucion": 0.004033803939819336
+      },
+      "Paginacion": {
+        "algoritmo": "Paginación",
+        "tasa_admision": 14.000000000000002,
+        "utilizacion_memoria": 100.0,
+        "fallos_pagina": 105,
+        "marcos_usados": 256,
+        "tiempo_ejecucion": 0.01152181625366211
+      }
+    },
+    "disco": {
+      "FCFS_Disco": {
+        "algoritmo": "FCFS Disco",
+        "movimientos_total": 6403,
+        "movimiento_promedio": 64.03,
+        "tiempo_acceso_promedio": 640.3000000000001,
+        "tiempo_ejecucion": 0.01043391227722168
+      },
+      "SSTF": {
+        "algoritmo": "SSTF Disco",
+        "movimientos_total": 449,
+        "movimiento_promedio": 4.49,
+        "tiempo_acceso_promedio": 44.900000000000006,
+        "tiempo_ejecucion": 0.01660633087158203
+      },
+      "SCAN": {
+        "algoritmo": "SCAN Disco",
+        "movimientos_total": 343,
+        "movimiento_promedio": 3.648936170212766,
+        "tiempo_acceso_promedio": 34.300000000000004,
+        "tiempo_ejecucion": 0.009964227676391602
+      }
+    },
+    "timestamp": 1764365845.0494893
+  },
+  "500": {
+    "cpu": {
+      "FCFS": {
+        "algoritmo": "FCFS",
+        "tiempo_espera_promedio": 3438.184,
+        "tiempo_respuesta_promedio": 3454.07,
+        "throughput": 0.06294850812035754,
+        "tiempo_total": 7943,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 0.04768633842468262
+      },
+      "SJF": {
+        "algoritmo": "SJF",
+        "tiempo_espera_promedio": 3203.618,
+        "tiempo_respuesta_promedio": 3219.504,
+        "throughput": 0.05616715344866322,
+        "tiempo_total": 8902,
+        "utilizacion_cpu": 89.2271399685464,
+        "tiempo_ejecucion": 0.04960823059082031
+      },
+      "RoundRobin": {
+        "algoritmo": "Round Robin",
+        "tiempo_espera_promedio": 4745.138,
+        "tiempo_respuesta_promedio": 4761.024,
+        "throughput": 0.06294850812035754,
+        "tiempo_total": 7943,
+        "quantum": 4,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 2.945970296859741
+      }
+    },
+    "memoria": {
+      "Particiones_Fijas": {
+        "algoritmo": "Particiones Fijas",
+        "tasa_admision": 45.800000000000004,
+        "utilizacion_memoria": 53.15911572052402,
+        "fragmentacion_interna": 6865,
+        "tiempo_ejecucion": 0.04137277603149414
+      },
+      "Particiones_Variables": {
+        "algoritmo": "Particiones Variables",
+        "tasa_admision": 15.6,
+        "utilizacion_memoria": 98.92578125,
+        "fragmentacion_externa": 11,
+        "tiempo_ejecucion": 0.006876230239868164
+      },
+      "Paginacion": {
+        "algoritmo": "Paginación",
+        "tasa_admision": 3.0,
+        "utilizacion_memoria": 100.0,
+        "fallos_pagina": 114,
+        "marcos_usados": 256,
+        "tiempo_ejecucion": 0.043596744537353516
+      }
+    },
+    "disco": {
+      "FCFS_Disco": {
+        "algoritmo": "FCFS Disco",
+        "movimientos_total": 29211,
+        "movimiento_promedio": 58.422,
+        "tiempo_acceso_promedio": 2921.1000000000004,
+        "tiempo_ejecucion": 0.03513622283935547
+      },
+      "SSTF": {
+        "algoritmo": "SSTF Disco",
+        "movimientos_total": 522,
+        "movimiento_promedio": 1.044,
+        "tiempo_acceso_promedio": 52.2,
+        "tiempo_ejecucion": 0.10025429725646973
+      },
+      "SCAN": {
+        "algoritmo": "SCAN Disco",
+        "movimientos_total": 348,
+        "movimiento_promedio": 0.8055555555555556,
+        "tiempo_acceso_promedio": 34.800000000000004,
+        "tiempo_ejecucion": 0.03423023223876953
+      }
+    },
+    "timestamp": 1764365848.3607204
+  },
+  "1000": {
+    "cpu": {
+      "FCFS": {
+        "algoritmo": "FCFS",
+        "tiempo_espera_promedio": 7183.724,
+        "tiempo_respuesta_promedio": 7199.152,
+        "throughput": 0.06481721545242417,
+        "tiempo_total": 15428,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 0.1994645595550537
+      },
+      "SJF": {
+        "algoritmo": "SJF",
+        "tiempo_espera_promedio": 5672.24,
+        "tiempo_respuesta_promedio": 5687.668,
+        "throughput": 0.06093473889464383,
+        "tiempo_total": 16411,
+        "utilizacion_cpu": 94.01011516665652,
+        "tiempo_ejecucion": 0.08342361450195312
+      },
+      "RoundRobin": {
+        "algoritmo": "Round Robin",
+        "tiempo_espera_promedio": 9482.026,
+        "tiempo_respuesta_promedio": 9497.454,
+        "throughput": 0.06481721545242417,
+        "tiempo_total": 15428,
+        "quantum": 4,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 19.607975959777832
+      }
+    },
+    "memoria": {
+      "Particiones_Fijas": {
+        "algoritmo": "Particiones Fijas",
+        "tasa_admision": 45.2,
+        "utilizacion_memoria": 55.33047566371682,
+        "fragmentacion_interna": 12922,
+        "tiempo_ejecucion": 0.10756874084472656
+      },
+      "Particiones_Variables": {
+        "algoritmo": "Particiones Variables",
+        "tasa_admision": 9.700000000000001,
+        "utilizacion_memoria": 99.8046875,
+        "fragmentacion_externa": 2,
+        "tiempo_ejecucion": 0.012377738952636719
+      },
+      "Paginacion": {
+        "algoritmo": "Paginación",
+        "tasa_admision": 1.6,
+        "utilizacion_memoria": 100.0,
+        "fallos_pagina": 139,
+        "marcos_usados": 256,
+        "tiempo_ejecucion": 0.10515236854553223
+      }
+    },
+    "disco": {
+      "FCFS_Disco": {
+        "algoritmo": "FCFS Disco",
+        "movimientos_total": 60113,
+        "movimiento_promedio": 60.113,
+        "tiempo_acceso_promedio": 6011.3,
+        "tiempo_ejecucion": 0.08264422416687012
+      },
+      "SSTF": {
+        "algoritmo": "SSTF Disco",
+        "movimientos_total": 482,
+        "movimiento_promedio": 0.482,
+        "tiempo_acceso_promedio": 48.2,
+        "tiempo_ejecucion": 0.40283823013305664
+      },
+      "SCAN": {
+        "algoritmo": "SCAN Disco",
+        "movimientos_total": 348,
+        "movimiento_promedio": 0.38839285714285715,
+        "tiempo_acceso_promedio": 34.800000000000004,
+        "tiempo_ejecucion": 0.07266736030578613
+      }
+    },
+    "timestamp": 1764365869.0416715
+  },
+  "1500": {
+    "cpu": {
+      "FCFS": {
+        "algoritmo": "FCFS",
+        "tiempo_espera_promedio": 11570.244666666667,
+        "tiempo_respuesta_promedio": 11586.31,
+        "throughput": 0.06224582952942153,
+        "tiempo_total": 24098,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 0.14993500709533691
+      },
+      "SJF": {
+        "algoritmo": "SJF",
+        "tiempo_espera_promedio": 8648.840666666667,
+        "tiempo_respuesta_promedio": 8664.906,
+        "throughput": 0.059918510825277625,
+        "tiempo_total": 25034,
+        "utilizacion_cpu": 96.26108492450267,
+        "tiempo_ejecucion": 0.24727773666381836
+      },
+      "RoundRobin": {
+        "algoritmo": "Round Robin",
+        "tiempo_espera_promedio": 15460.454,
+        "tiempo_respuesta_promedio": 15476.519333333334,
+        "throughput": 0.06224582952942153,
+        "tiempo_total": 24098,
+        "quantum": 4,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 70.33725619316101
+      }
+    },
+    "memoria": {
+      "Particiones_Fijas": {
+        "algoritmo": "Particiones Fijas",
+        "tasa_admision": 48.06666666666667,
+        "utilizacion_memoria": 53.09466019417476,
+        "fragmentacion_interna": 21644,
+        "tiempo_ejecucion": 0.1251389980316162
+      },
+      "Particiones_Variables": {
+        "algoritmo": "Particiones Variables",
+        "tasa_admision": 7.8,
+        "utilizacion_memoria": 98.92578125,
+        "fragmentacion_externa": 11,
+        "tiempo_ejecucion": 0.010289669036865234
+      },
+      "Paginacion": {
+        "algoritmo": "Paginación",
+        "tasa_admision": 1.2666666666666666,
+        "utilizacion_memoria": 100.0,
+        "fallos_pagina": 135,
+        "marcos_usados": 256,
+        "tiempo_ejecucion": 0.12939763069152832
+      }
+    },
+    "disco": {
+      "FCFS_Disco": {
+        "algoritmo": "FCFS Disco",
+        "movimientos_total": 91066,
+        "movimiento_promedio": 60.71066666666667,
+        "tiempo_acceso_promedio": 9106.6,
+        "tiempo_ejecucion": 0.11532163619995117
+      },
+      "SSTF": {
+        "algoritmo": "SSTF Disco",
+        "movimientos_total": 492,
+        "movimiento_promedio": 0.328,
+        "tiempo_acceso_promedio": 49.2,
+        "tiempo_ejecucion": 1.197061538696289
+      },
+      "SCAN": {
+        "algoritmo": "SCAN Disco",
+        "movimientos_total": 348,
+        "movimiento_promedio": 0.25758697261287933,
+        "tiempo_acceso_promedio": 34.800000000000004,
+        "tiempo_ejecucion": 0.14137983322143555
+      }
+    },
+    "timestamp": 1764365941.5058863
+  },
+  "2000": {
+    "cpu": {
+      "FCFS": {
+        "algoritmo": "FCFS",
+        "tiempo_espera_promedio": 14955.243,
+        "tiempo_respuesta_promedio": 14970.672,
+        "throughput": 0.06481301445330222,
+        "tiempo_total": 30858,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 0.258542537689209
+      },
+      "SJF": {
+        "algoritmo": "SJF",
+        "tiempo_espera_promedio": 10878.4515,
+        "tiempo_respuesta_promedio": 10893.8805,
+        "throughput": 0.06283380458686773,
+        "tiempo_total": 31830,
+        "utilizacion_cpu": 96.94627709707822,
+        "tiempo_ejecucion": 0.37063074111938477
+      },
+      "RoundRobin": {
+        "algoritmo": "Round Robin",
+        "tiempo_espera_promedio": 19687.8015,
+        "tiempo_respuesta_promedio": 19703.2305,
+        "throughput": 0.06481301445330222,
+        "tiempo_total": 30858,
+        "quantum": 4,
+        "utilizacion_cpu": 100.0,
+        "tiempo_ejecucion": 164.43441939353943
+      }
+    },
+    "memoria": {
+      "Particiones_Fijas": {
+        "algoritmo": "Particiones Fijas",
+        "tasa_admision": 49.65,
+        "utilizacion_memoria": 54.61354481369587,
+        "fragmentacion_interna": 28844,
+        "tiempo_ejecucion": 0.15108513832092285
+      },
+      "Particiones_Variables": {
+        "algoritmo": "Particiones Variables",
+        "tasa_admision": 6.75,
+        "utilizacion_memoria": 99.8046875,
+        "fragmentacion_externa": 2,
+        "tiempo_ejecucion": 0.010744810104370117
+      },
+      "Paginacion": {
+        "algoritmo": "Paginación",
+        "tasa_admision": 0.8500000000000001,
+        "utilizacion_memoria": 100.0,
+        "fallos_pagina": 154,
+        "marcos_usados": 256,
+        "tiempo_ejecucion": 0.1478126049041748
+      }
+    },
+    "disco": {
+      "FCFS_Disco": {
+        "algoritmo": "FCFS Disco",
+        "movimientos_total": 117631,
+        "movimiento_promedio": 58.8155,
+        "tiempo_acceso_promedio": 11763.1,
+        "tiempo_ejecucion": 0.13451075553894043
+      },
+      "SSTF": {
+        "algoritmo": "SSTF Disco",
+        "movimientos_total": 496,
+        "movimiento_promedio": 0.248,
+        "tiempo_acceso_promedio": 49.6,
+        "tiempo_ejecucion": 1.352674961090088
+      },
+      "SCAN": {
+        "algoritmo": "SCAN Disco",
+        "movimientos_total": 348,
+        "movimiento_promedio": 0.1939799331103679,
+        "tiempo_acceso_promedio": 34.800000000000004,
+        "tiempo_ejecucion": 0.14032292366027832
+      }
+    },
+    "timestamp": 1764366108.5206451
+  }
+}

@@ -1,75 +1,75 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {section}{RESUMEN}{1}{Doc-Start}%
-\contentsline {section}{\numberline {1}INTRODUCCIÓN}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Justificación}{5}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Objetivos}{5}{subsection.1.2}%
-\contentsline {subsubsection}{\numberline {1.2.1}Objetivo General}{5}{subsubsection.1.2.1}%
-\contentsline {subsubsection}{\numberline {1.2.2}Objetivos Específicos}{5}{subsubsection.1.2.2}%
-\contentsline {section}{\numberline {2}MARCO TEÓRICO}{6}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Sistemas Operativos y Gestión de Recursos}{6}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Planificación de Procesos}{6}{subsection.2.2}%
-\contentsline {subsubsection}{\numberline {2.2.1}First-Come, First-Served (FCFS)}{6}{subsubsection.2.2.1}%
-\contentsline {subsubsection}{\numberline {2.2.2}Shortest Job First (SJF)}{6}{subsubsection.2.2.2}%
-\contentsline {subsubsection}{\numberline {2.2.3}Round Robin (RR)}{7}{subsubsection.2.2.3}%
-\contentsline {subsection}{\numberline {2.3}Gestión de Memoria}{7}{subsection.2.3}%
-\contentsline {subsubsection}{\numberline {2.3.1}Particiones Fijas}{7}{subsubsection.2.3.1}%
-\contentsline {subsubsection}{\numberline {2.3.2}Particiones Variables}{7}{subsubsection.2.3.2}%
-\contentsline {subsubsection}{\numberline {2.3.3}Paginación}{7}{subsubsection.2.3.3}%
-\contentsline {subsection}{\numberline {2.4}Planificación de Disco}{7}{subsection.2.4}%
-\contentsline {subsubsection}{\numberline {2.4.1}FCFS Disco}{7}{subsubsection.2.4.1}%
-\contentsline {subsubsection}{\numberline {2.4.2}Shortest Seek Time First (SSTF)}{8}{subsubsection.2.4.2}%
-\contentsline {subsubsection}{\numberline {2.4.3}SCAN (Algoritmo del Ascensor)}{8}{subsubsection.2.4.3}%
-\contentsline {section}{\numberline {3}METODOLOGÍA}{8}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Diseño de la Investigación}{8}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Arquitectura del Simulador}{8}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Generación de Carga de Trabajo}{8}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Métricas de Evaluación}{9}{subsection.3.4}%
-\contentsline {subsubsection}{\numberline {3.4.1}Métricas de CPU}{9}{subsubsection.3.4.1}%
-\contentsline {subsubsection}{\numberline {3.4.2}Métricas de Memoria}{9}{subsubsection.3.4.2}%
-\contentsline {subsubsection}{\numberline {3.4.3}Métricas de Disco}{9}{subsubsection.3.4.3}%
-\contentsline {subsection}{\numberline {3.5}Procedimiento Experimental}{10}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}Herramientas y Tecnologías}{10}{subsection.3.6}%
-\contentsline {section}{\numberline {4}DESARROLLO}{10}{section.4}%
-\contentsline {subsection}{\numberline {4.1}1) Identificación de Recursos y Algoritmos Desarrollados}{10}{subsection.4.1}%
-\contentsline {subsubsection}{\numberline {4.1.1}Características Técnicas de los Algoritmos}{11}{subsubsection.4.1.1}%
-\contentsline {subsection}{\numberline {4.2}2) Definición del Problema Específico}{11}{subsection.4.2}%
-\contentsline {subsubsection}{\numberline {4.2.1}Planteamiento del Problema}{12}{subsubsection.4.2.1}%
-\contentsline {subsubsection}{\numberline {4.2.2}Problemas Específicos por Recurso y Descripción de Algoritmos}{12}{subsubsection.4.2.2}%
-\contentsline {subsubsection}{\numberline {4.2.3}Justificación del Problema}{14}{subsubsection.4.2.3}%
-\contentsline {subsection}{\numberline {4.3}3) Estrategia de Solución del Problema (Cómo se Resuelve)}{15}{subsection.4.3}%
-\contentsline {subsubsection}{\numberline {4.3.1}Enfoque Metodológico}{15}{subsubsection.4.3.1}%
-\contentsline {subsubsection}{\numberline {4.3.2}Justificación de la Estrategia}{15}{subsubsection.4.3.2}%
-\contentsline {subsubsection}{\numberline {4.3.3}Metodología de Solución}{15}{subsubsection.4.3.3}%
-\contentsline {subsubsection}{\numberline {4.3.4}Fundamentos Matemáticos de la Solución}{17}{subsubsection.4.3.4}%
-\contentsline {subsection}{\numberline {4.4}4) Diseño de la Estrategia General de Solución}{18}{subsection.4.4}%
-\contentsline {subsubsection}{\numberline {4.4.1}Patrones de Diseño Implementados}{19}{subsubsection.4.4.1}%
-\contentsline {subsubsection}{\numberline {4.4.2}Flujo de Ejecución del Sistema}{19}{subsubsection.4.4.2}%
-\contentsline {subsection}{\numberline {4.5}5) Desarrollo - Código del Programa Principal y Algoritmos}{20}{subsection.4.5}%
-\contentsline {subsubsection}{\numberline {4.5.1}a) Código del Programa Principal}{20}{subsubsection.4.5.1}%
-\contentsline {subsubsection}{\numberline {4.5.2}b) Código Principal de Algoritmos de CPU}{22}{subsubsection.4.5.2}%
-\contentsline {subsubsection}{\numberline {4.5.3}c) Código Principal de Algoritmos de Memoria}{25}{subsubsection.4.5.3}%
-\contentsline {subsection}{\numberline {4.6}6) Pruebas de Corrida (Entrada x1 → Salida x2)}{26}{subsection.4.6}%
-\contentsline {subsubsection}{\numberline {4.6.1}Entrada x1: Conjunto de 5 Procesos de Prueba}{27}{subsubsection.4.6.1}%
-\contentsline {subsubsection}{\numberline {4.6.2}Salida x2: Resultados Calculados Manualmente}{27}{subsubsection.4.6.2}%
-\contentsline {subsubsection}{\numberline {4.6.3}Pruebas Adicionales con Diferentes Algoritmos}{28}{subsubsection.4.6.3}%
-\contentsline {subsubsection}{\numberline {4.6.4}Pruebas Adicionales - Gestión de Memoria}{28}{subsubsection.4.6.4}%
-\contentsline {subsubsection}{\numberline {4.6.5}Pruebas Adicionales - Planificación de Disco}{29}{subsubsection.4.6.5}%
-\contentsline {subsubsection}{\numberline {4.6.6}Resumen de Validación de Pruebas}{31}{subsubsection.4.6.6}%
-\contentsline {subsection}{\numberline {4.7}7) Conclusiones respecto al Producto Desarrollado}{31}{subsection.4.7}%
-\contentsline {subsubsection}{\numberline {4.7.1}¿Se logró lo propuesto?}{31}{subsubsection.4.7.1}%
-\contentsline {section}{\numberline {5}ANEXOS}{35}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Anexo 1: Código Fuente Completo}{35}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Anexo 2: Resultados Detallados de Pruebas}{35}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Anexo 3: Manual de Usuario}{35}{subsection.5.3}%
-\contentsline {subsubsection}{\numberline {5.3.1}3.1 Instalación}{35}{subsubsection.5.3.1}%
-\contentsline {subsubsection}{\numberline {5.3.2}3.2 Ejecución}{35}{subsubsection.5.3.2}%
-\contentsline {subsection}{\numberline {5.4}Anexo 4: Capturas de Pantalla del Simulador}{35}{subsection.5.4}%
-\contentsline {subsubsection}{\numberline {5.4.1}4.1 Ventana Principal del Simulador}{36}{subsubsection.5.4.1}%
-\contentsline {subsubsection}{\numberline {5.4.2}4.2 Generación de 1000 Procesos}{36}{subsubsection.5.4.2}%
+\contentsline {section}{\numberline {1}INTRODUCCIÓN}{4}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Justificación}{4}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Objetivos}{4}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Objetivo General}{4}{subsubsection.1.2.1}%
+\contentsline {subsubsection}{\numberline {1.2.2}Objetivos Específicos}{4}{subsubsection.1.2.2}%
+\contentsline {section}{\numberline {2}MARCO TEÓRICO}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Sistemas Operativos y Gestión de Recursos}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Planificación de Procesos}{5}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}First-Come, First-Served (FCFS)}{5}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Shortest Job First (SJF)}{5}{subsubsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.3}Round Robin (RR)}{6}{subsubsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.3}Gestión de Memoria}{6}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Particiones Fijas}{6}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Particiones Variables}{6}{subsubsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.3}Paginación}{6}{subsubsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.4}Planificación de Disco}{6}{subsection.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.1}FCFS Disco}{6}{subsubsection.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.4.2}Shortest Seek Time First (SSTF)}{7}{subsubsection.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.4.3}SCAN (Algoritmo del Ascensor)}{7}{subsubsection.2.4.3}%
+\contentsline {section}{\numberline {3}METODOLOGÍA}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Diseño de la Investigación}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Arquitectura del Simulador}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Generación de Carga de Trabajo}{7}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Métricas de Evaluación}{8}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Métricas de CPU}{8}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Métricas de Memoria}{8}{subsubsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.3}Métricas de Disco}{8}{subsubsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.5}Procedimiento Experimental}{9}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Herramientas y Tecnologías}{9}{subsection.3.6}%
+\contentsline {section}{\numberline {4}DESARROLLO}{9}{section.4}%
+\contentsline {subsection}{\numberline {4.1}1) Identificación de Recursos y Algoritmos Desarrollados}{9}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Características Técnicas de los Algoritmos}{10}{subsubsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.2}2) Definición del Problema Específico}{10}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Planteamiento del Problema}{11}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Problemas Específicos por Recurso y Descripción de Algoritmos}{11}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.3}Justificación del Problema}{13}{subsubsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.3}3) Estrategia de Solución del Problema (Cómo se Resuelve)}{14}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Enfoque Metodológico}{14}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Justificación de la Estrategia}{14}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3}Metodología de Solución}{14}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.4}Fundamentos Matemáticos de la Solución}{16}{subsubsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.4}4) Diseño de la Estrategia General de Solución}{17}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.1}Patrones de Diseño Implementados}{18}{subsubsection.4.4.1}%
+\contentsline {subsubsection}{\numberline {4.4.2}Flujo de Ejecución del Sistema}{18}{subsubsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.5}5) Desarrollo - Código del Programa Principal y Algoritmos}{19}{subsection.4.5}%
+\contentsline {subsubsection}{\numberline {4.5.1}a) Código del Programa Principal}{19}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {4.5.2}b) Código Principal de Algoritmos de CPU}{21}{subsubsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4.5.3}c) Código Principal de Algoritmos de Memoria}{24}{subsubsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.6}6) Pruebas de Corrida (Entrada x1 → Salida x2)}{25}{subsection.4.6}%
+\contentsline {subsubsection}{\numberline {4.6.1}Entrada x1: Conjunto de 5 Procesos de Prueba}{26}{subsubsection.4.6.1}%
+\contentsline {subsubsection}{\numberline {4.6.2}Salida x2: Resultados Calculados Manualmente}{26}{subsubsection.4.6.2}%
+\contentsline {subsubsection}{\numberline {4.6.3}Pruebas Adicionales con Diferentes Algoritmos}{27}{subsubsection.4.6.3}%
+\contentsline {subsubsection}{\numberline {4.6.4}Pruebas Adicionales - Gestión de Memoria}{27}{subsubsection.4.6.4}%
+\contentsline {subsubsection}{\numberline {4.6.5}Pruebas Adicionales - Planificación de Disco}{28}{subsubsection.4.6.5}%
+\contentsline {subsubsection}{\numberline {4.6.6}Resumen de Validación de Pruebas}{30}{subsubsection.4.6.6}%
+\contentsline {subsection}{\numberline {4.7}7) Conclusiones respecto al Producto Desarrollado}{30}{subsection.4.7}%
+\contentsline {subsubsection}{\numberline {4.7.1}¿Se logró lo propuesto?}{30}{subsubsection.4.7.1}%
+\contentsline {section}{\numberline {5}ANEXOS}{34}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Anexo 1: Código Fuente Completo}{34}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Anexo 2: Resultados Detallados de Pruebas}{34}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Anexo 3: Manual de Usuario}{34}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {5.3.1}3.1 Instalación}{34}{subsubsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {5.3.2}3.2 Ejecución}{34}{subsubsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.4}Anexo 4: Capturas de Pantalla del Simulador}{34}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {5.4.1}4.1 Ventana Principal del Simulador}{35}{subsubsection.5.4.1}%
+\contentsline {subsubsection}{\numberline {5.4.2}4.2 Generación de 1000 Procesos}{35}{subsubsection.5.4.2}%
 \contentsline {subsubsection}{\numberline {5.4.3}4.3 Ejecución de Algoritmos de CPU}{36}{subsubsection.5.4.3}%
 \contentsline {subsubsection}{\numberline {5.4.4}4.4 Resultados de Gestión de Memoria}{37}{subsubsection.5.4.4}%
-\contentsline {subsubsection}{\numberline {5.4.5}4.5 Planificación de Disco}{37}{subsubsection.5.4.5}%
-\contentsline {subsubsection}{\numberline {5.4.6}4.6 Gráficos Comparativos}{37}{subsubsection.5.4.6}%
-\contentsline {subsubsection}{\numberline {5.4.7}4.7 Salida Completa de Consola}{38}{subsubsection.5.4.7}%
-\contentsline {subsubsection}{\numberline {5.4.8}4.8 Sistema de Pruebas Automatizadas}{38}{subsubsection.5.4.8}%
-\contentsline {subsection}{\numberline {5.5}Anexo 5: Fórmulas Matemáticas Utilizadas}{38}{subsection.5.5}%
+\contentsline {subsubsection}{\numberline {5.4.5}4.5 Planificación de Disco}{38}{subsubsection.5.4.5}%
+\contentsline {subsubsection}{\numberline {5.4.6}4.6 Gráficos Comparativos}{39}{subsubsection.5.4.6}%
+\contentsline {subsubsection}{\numberline {5.4.7}4.7 Salida Completa de Consola}{40}{subsubsection.5.4.7}%
+\contentsline {subsubsection}{\numberline {5.4.8}4.8 Sistema de Pruebas Automatizadas}{41}{subsubsection.5.4.8}%
+\contentsline {subsection}{\numberline {5.5}Anexo 5: Fórmulas Matemáticas Utilizadas}{43}{subsection.5.5}%
