@@ -1,0 +1,20 @@
+# Dependencias del Simulador de Sistemas Operativos - UMSA
+# Sistemas Operativos INF135
+
+# Interfaz gráfica (incluida en Python estándar)
+# tkinter - GUI toolkit
+
+# Gráficos y visualización
+matplotlib>=3.5.0
+
+# Análisis de datos (opcional, para extensiones futuras)
+# numpy>=1.21.0
+# pandas>=1.3.0
+
+# Nota: Este proyecto está diseñado para usar principalmente
+# librerías estándar de Python para máxima compatibilidad
+
+# Para instalar las dependencias:
+# pip install -r requirements.txt
+
+# Versión mínima de Python recomendada: 3.8+
